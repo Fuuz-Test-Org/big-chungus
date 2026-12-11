@@ -1,0 +1,189 @@
+{
+  "packageDefinition": {
+    "name": "Big Chungus"
+  },
+  "packageDefinitionSelections": [
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "active"
+        },
+        {
+          "name": "substitutesDataFlowId"
+        },
+        {
+          "name": "dataFlowTypeId"
+        },
+        {
+          "name": "logLevelId"
+        },
+        {
+          "name": "moduleId"
+        }
+      ],
+      "id": "cmxiigp0300vf07753jfd9dzg",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "DataFlow",
+      "packageDefinitionVersionId": "cmxiigoy500va077529c43fyt",
+      "selected": [
+        {
+          "id": "btcIngest",
+          "label": "BTC Ingest"
+        },
+        {
+          "id": "fuuzConnectorTest",
+          "label": "Fuuz Connector Test"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "active"
+        },
+        {
+          "name": "edgeScreen"
+        },
+        {
+          "name": "forceFullscreen"
+        },
+        {
+          "name": "moduleId"
+        },
+        {
+          "name": "substitutesScreenId"
+        },
+        {
+          "name": "isWidget"
+        }
+      ],
+      "id": "cmxiigp0300vg077568yc6usf",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "Screen",
+      "packageDefinitionVersionId": "cmxiigoy500va077529c43fyt",
+      "selected": [
+        {
+          "id": "schedulerConfigurationComplexDistribution",
+          "label": "Scheduler Configuration Complex Distribution"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "moduleGroupId"
+        }
+      ],
+      "id": "cmxiigp0300vh07756vdt2crw",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "Module",
+      "packageDefinitionVersionId": "cmxiigoy500va077529c43fyt",
+      "selected": [
+        {
+          "id": "testing",
+          "label": "Testing"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "dataModelKindId"
+        }
+      ],
+      "id": "cmxiigp0300vi0775cj29cndr",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "DataModel",
+      "packageDefinitionVersionId": "cmxiigoy500va077529c43fyt",
+      "selected": [
+        {
+          "id": "secretsTest",
+          "label": "SecretsTest"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "icon"
+        },
+        {
+          "name": "description"
+        }
+      ],
+      "id": "cmxiigp0300vj07758pjies1p",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "ModuleGroup",
+      "packageDefinitionVersionId": "cmxiigoy500va077529c43fyt",
+      "selected": [
+        {
+          "id": "system",
+          "label": "System"
+        }
+      ]
+    }
+  ],
+  "packageDefinitionVersion": {
+    "exportedFileId": null,
+    "id": "cmxiigoy500va077529c43fyt",
+    "packageDefinitionId": "__currentApp",
+    "version": "0.0.1"
+  }
+}

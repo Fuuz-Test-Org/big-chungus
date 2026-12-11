@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "path": "app-components/dataModels/secretstest.json",
+      "sha256": "dd47f24e2d0e6db3bac86dd8e529375cdd64367a4380e04b5fe23cacd4930741"
+    },
+    {
+      "path": "app-components/dataFlows/btc-ingest.json",
+      "sha256": "bceda5111ae6a4e097ab1e29ac42b4c6928aef48af75084df91ec773bb7c5c0c"
+    },
+    {
+      "path": "app-components/dataFlows/fuuz-connector-test.json",
+      "sha256": "d5864626c2be45ccb28a11937ca49a76823026b879113ab4aeb23d3ce5dd551f"
+    },
+    {
+      "path": "app-components/screens/scheduler-configuration-complex-distribution.json",
+      "sha256": "1e150b9e6f69ccf93a3bad81d48e4fcfc9e9e48b2520413bb065014b27724281"
+    },
+    {
+      "path": "collections/ModuleGroup/system.json",
+      "sha256": "487093772958d0fc3cb32eda24ed20c5869008b0533ba961906d417606c54be1"
+    },
+    {
+      "path": "collections/Module/testing.json",
+      "sha256": "39515e7f0c3db89865aa09b3eb7b0f127a5c0c9e4c6a24290a1acbeee7ce035a"
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "b4a2c73ecaa0a0abdb408e8930c9b0e8217682c8be279e7bc16998e487694092"
+    },
+    {
+      "path": "definition.json",
+      "sha256": "2c1263b62030447689e9b138635f497c1d1efd44acb46889dd103ab163f50505"
+    }
+  ]
+}
