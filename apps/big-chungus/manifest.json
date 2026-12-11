@@ -1,0 +1,48 @@
+{
+  "applicationPublisherId": null,
+  "assets": [],
+  "catalog": {
+    "description": "",
+    "id": "big-chungus",
+    "name": "Big Chungus",
+    "publisher": "Fuuz-Test-Org",
+    "tags": [],
+    "type": "application"
+  },
+  "collections": [
+    {
+      "api": "application",
+      "modelName": "ModuleGroup"
+    },
+    {
+      "api": "application",
+      "modelName": "Module"
+    }
+  ],
+  "components": {
+    "dataFlows": [
+      "btc-ingest",
+      "fuuz-connector-test"
+    ],
+    "dataModels": [
+      "secretstest"
+    ],
+    "screens": [
+      "scheduler-configuration-complex-distribution"
+    ]
+  },
+  "dependencies": {},
+  "enterpriseId": "local",
+  "environmentId": "build",
+  "name": "Big Chungus",
+  "platformVersion": "2026.12.0",
+  "repoLayoutVersion": 1,
+  "repository": {
+    "directory": "apps/big-chungus",
+    "type": "git",
+    "url": "https://github.com/Fuuz-Test-Org/big-chungus"
+  },
+  "requiredSecrets": [],
+  "specVersion": "2.0.0",
+  "version": "0.0.1"
+}
