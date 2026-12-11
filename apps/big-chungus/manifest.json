@@ -2,12 +2,16 @@
   "applicationPublisherId": null,
   "assets": [],
   "catalog": {
+    "assetName": "big-chungus-1.0.0.fuuz",
     "description": "",
     "id": "big-chungus",
     "name": "Big Chungus",
     "publisher": "Fuuz-Test-Org",
+    "releaseTag": "big-chungus@1.0.0",
+    "sha256": "10e6ac394a52a60655701f21a61669dde584ed972bb621b1bffb774d7756843e",
     "tags": [],
-    "type": "application"
+    "type": "application",
+    "version": "1.0.0"
   },
   "collections": [
     {
