@@ -1,0 +1,365 @@
+{
+  "header": {
+    "active": true,
+    "dataFlowTypeId": "System",
+    "description": "",
+    "id": "secondFlow",
+    "logLevelId": "Info",
+    "moduleId": "testing",
+    "name": "Second Flow",
+    "substitutesDataFlowId": null
+  },
+  "version": {
+    "dataFlowId": "secondFlow",
+    "description": "",
+    "diagram": {
+      "gridSize": 5,
+      "id": "cmp1hhjin01az077549jf7dr7",
+      "layers": [
+        {
+          "id": "83fb59ef-cc44-497c-ad3e-0a7c015f6270",
+          "isSvg": true,
+          "models": {
+            "3e9b74ce-989e-45bd-9ac2-a990e7190515": {
+              "curvyness": 50,
+              "id": "3e9b74ce-989e-45bd-9ac2-a990e7190515",
+              "labels": [],
+              "points": [
+                {
+                  "id": "ec834fb3-ef58-4c21-9719-df90136119de",
+                  "type": "point",
+                  "x": 204,
+                  "y": 89.58
+                },
+                {
+                  "id": "63ef8dbc-9434-4f49-bbc8-86436cf2df0e",
+                  "type": "point",
+                  "x": 253.33,
+                  "y": 89.58
+                }
+              ],
+              "source": "bfb87358-e640-410c-8e2d-d4c9fa28f216",
+              "sourcePort": "cmp1gj6wq001k2a6k19hlqud3",
+              "target": "0417a587-c4b7-46db-a08d-fe49f9cb12cb",
+              "targetPort": "cmp1gj6wt002c2a6kr3jiug44",
+              "type": "default",
+              "width": 3
+            },
+            "87ce68d6-5ece-4277-bd4b-e7130b662292": {
+              "curvyness": 50,
+              "id": "87ce68d6-5ece-4277-bd4b-e7130b662292",
+              "labels": [],
+              "points": [
+                {
+                  "id": "40678292-722d-4d16-a390-c60a4994b5f8",
+                  "type": "point",
+                  "x": 204,
+                  "y": 218.58
+                },
+                {
+                  "id": "583a0b8a-b792-406c-acb2-c7c861893324",
+                  "type": "point",
+                  "x": 254.67,
+                  "y": 219.58
+                }
+              ],
+              "selected": true,
+              "source": "d9d45e45-8afd-4340-a211-fd6b7372de9b",
+              "sourcePort": "cmp1gj6wr001q2a6kyk8vgdm3",
+              "target": "a4af4b65-612d-4a37-95f5-248075ffd029",
+              "targetPort": "cmp1gj6ws00202a6kentln1sj",
+              "type": "default",
+              "width": 3
+            }
+          },
+          "transformed": true,
+          "type": "diagram-links"
+        },
+        {
+          "id": "3c06bdd0-0c41-4230-a74a-7b7c175871ed",
+          "isSvg": false,
+          "models": {
+            "0417a587-c4b7-46db-a08d-fe49f9cb12cb": {
+              "data": {
+                "flowId": "secondFlow",
+                "nextNodes": []
+              },
+              "debug": {
+                "breakpointEnabled": false,
+                "publishSubscribeClient": false,
+                "publishToMFGx": false
+              },
+              "id": "0417a587-c4b7-46db-a08d-fe49f9cb12cb",
+              "logging": {
+                "enableTraceLogging": false,
+                "executionFailed": true,
+                "executionMetrics": false,
+                "executionStarted": false,
+                "executionSucceeded": false
+              },
+              "name": "Execute Flow",
+              "ports": [
+                {
+                  "id": "cmp1gj6wt002c2a6kr3jiug44",
+                  "in": true,
+                  "links": [
+                    "3e9b74ce-989e-45bd-9ac2-a990e7190515"
+                  ],
+                  "name": "cmp1gj6wt002d2a6k2zimygav",
+                  "parentNode": "0417a587-c4b7-46db-a08d-fe49f9cb12cb",
+                  "type": "default",
+                  "x": 245.5,
+                  "y": 81.75
+                },
+                {
+                  "fieldLabel": "Output",
+                  "fieldPath": "data.nextNodes",
+                  "groupIndex": null,
+                  "groupPath": null,
+                  "id": "cmp1gj6wt002e2a6kbastr0gh",
+                  "in": false,
+                  "links": [],
+                  "name": "cmp1gj6wt002f2a6ksly2ec42",
+                  "parentNode": "0417a587-c4b7-46db-a08d-fe49f9cb12cb",
+                  "type": "default",
+                  "x": 399.83,
+                  "y": 81.75
+                }
+              ],
+              "selected": false,
+              "type": "executeFlow",
+              "x": 253.67,
+              "y": 50
+            },
+            "a4af4b65-612d-4a37-95f5-248075ffd029": {
+              "data": {
+                "nextNodes": [],
+                "responseTransform": "\"THIS IS THE SECOND BASE FLOW\""
+              },
+              "debug": {
+                "breakpointEnabled": false,
+                "publishSubscribeClient": false,
+                "publishToMFGx": false
+              },
+              "id": "a4af4b65-612d-4a37-95f5-248075ffd029",
+              "logging": {
+                "enableTraceLogging": false,
+                "executionFailed": true,
+                "executionMetrics": false,
+                "executionStarted": false,
+                "executionSucceeded": false
+              },
+              "name": "Response",
+              "ports": [
+                {
+                  "fieldLabel": "Response",
+                  "id": "cmp1gj6ws00202a6kentln1sj",
+                  "in": true,
+                  "links": [
+                    "87ce68d6-5ece-4277-bd4b-e7130b662292"
+                  ],
+                  "name": "cmp1gj6ws00212a6kpodoy34l",
+                  "parentNode": "a4af4b65-612d-4a37-95f5-248075ffd029",
+                  "type": "default",
+                  "x": 246.84,
+                  "y": 211.75
+                },
+                {
+                  "fieldLabel": "Output",
+                  "fieldPath": "data.nextNodes",
+                  "groupIndex": null,
+                  "groupPath": null,
+                  "id": "cmp1gj6ws00222a6k48hku5ch",
+                  "in": false,
+                  "links": [],
+                  "name": "cmp1gj6ws00232a6k09mzwh7j",
+                  "parentNode": "a4af4b65-612d-4a37-95f5-248075ffd029",
+                  "type": "default",
+                  "x": 401.17,
+                  "y": 211.75
+                }
+              ],
+              "selected": true,
+              "type": "response",
+              "x": 255,
+              "y": 180
+            },
+            "bfb87358-e640-410c-8e2d-d4c9fa28f216": {
+              "data": {
+                "context": {},
+                "nextNodes": [
+                  "0417a587-c4b7-46db-a08d-fe49f9cb12cb"
+                ],
+                "payload": {}
+              },
+              "debug": {
+                "breakpointEnabled": false,
+                "publishSubscribeClient": false,
+                "publishToMFGx": false
+              },
+              "id": "bfb87358-e640-410c-8e2d-d4c9fa28f216",
+              "logging": {
+                "enableTraceLogging": false,
+                "executionFailed": true,
+                "executionMetrics": false,
+                "executionStarted": false,
+                "executionSucceeded": false
+              },
+              "name": "Source",
+              "ports": [
+                {
+                  "fieldLabel": "Output",
+                  "fieldPath": "data.nextNodes",
+                  "groupIndex": null,
+                  "groupPath": null,
+                  "id": "cmp1gj6wq001k2a6k19hlqud3",
+                  "in": false,
+                  "links": [
+                    "3e9b74ce-989e-45bd-9ac2-a990e7190515"
+                  ],
+                  "name": "cmp1gj6wq001l2a6khcupaeq6",
+                  "parentNode": "bfb87358-e640-410c-8e2d-d4c9fa28f216",
+                  "type": "default",
+                  "x": 196.17,
+                  "y": 81.75
+                }
+              ],
+              "selected": false,
+              "type": "debugSource",
+              "x": 50,
+              "y": 50
+            },
+            "d9d45e45-8afd-4340-a211-fd6b7372de9b": {
+              "data": {
+                "nextNodes": [
+                  "a4af4b65-612d-4a37-95f5-248075ffd029"
+                ]
+              },
+              "debug": {
+                "breakpointEnabled": false,
+                "publishSubscribeClient": false,
+                "publishToMFGx": false
+              },
+              "id": "d9d45e45-8afd-4340-a211-fd6b7372de9b",
+              "logging": {
+                "enableTraceLogging": false,
+                "executionFailed": true,
+                "executionMetrics": false,
+                "executionStarted": false,
+                "executionSucceeded": false
+              },
+              "name": "Request",
+              "ports": [
+                {
+                  "fieldLabel": "Payload",
+                  "fieldPath": "data.nextNodes",
+                  "groupIndex": null,
+                  "groupPath": null,
+                  "id": "cmp1gj6wr001q2a6kyk8vgdm3",
+                  "in": false,
+                  "links": [
+                    "87ce68d6-5ece-4277-bd4b-e7130b662292"
+                  ],
+                  "name": "cmp1gj6wr001r2a6k611b18nw",
+                  "parentNode": "d9d45e45-8afd-4340-a211-fd6b7372de9b",
+                  "type": "default",
+                  "x": 196.17,
+                  "y": 210.75
+                }
+              ],
+              "selected": false,
+              "type": "request",
+              "x": 50,
+              "y": 179
+            }
+          },
+          "transformed": true,
+          "type": "diagram-nodes"
+        }
+      ],
+      "name": "Second Flow",
+      "offsetX": 432,
+      "offsetY": 239,
+      "type": "System",
+      "version": "0.0.4",
+      "walkthrough": {
+        "steps": []
+      },
+      "zoom": 100
+    },
+    "flow": {
+      "id": "cmp1hhjin01az077549jf7dr7",
+      "name": "Second Flow",
+      "nodes": [
+        {
+          "data": {
+            "nextNodes": [
+              "a4af4b65-612d-4a37-95f5-248075ffd029"
+            ]
+          },
+          "debug": {
+            "breakpointEnabled": false,
+            "publishSubscribeClient": false,
+            "publishToMFGx": false
+          },
+          "id": "d9d45e45-8afd-4340-a211-fd6b7372de9b",
+          "logging": {
+            "enableTraceLogging": false,
+            "executionFailed": true,
+            "executionMetrics": false,
+            "executionStarted": false,
+            "executionSucceeded": false
+          },
+          "name": "Request",
+          "type": "request"
+        },
+        {
+          "data": {
+            "nextNodes": [],
+            "responseTransform": "\"THIS IS THE SECOND BASE FLOW\""
+          },
+          "debug": {
+            "breakpointEnabled": false,
+            "publishSubscribeClient": false,
+            "publishToMFGx": false
+          },
+          "id": "a4af4b65-612d-4a37-95f5-248075ffd029",
+          "logging": {
+            "enableTraceLogging": false,
+            "executionFailed": true,
+            "executionMetrics": false,
+            "executionStarted": false,
+            "executionSucceeded": false
+          },
+          "name": "Response",
+          "type": "response"
+        },
+        {
+          "data": {
+            "flowId": "secondFlow",
+            "nextNodes": []
+          },
+          "debug": {
+            "breakpointEnabled": false,
+            "publishSubscribeClient": false,
+            "publishToMFGx": false
+          },
+          "id": "0417a587-c4b7-46db-a08d-fe49f9cb12cb",
+          "logging": {
+            "enableTraceLogging": false,
+            "executionFailed": true,
+            "executionMetrics": false,
+            "executionStarted": false,
+            "executionSucceeded": false
+          },
+          "name": "Execute Flow",
+          "type": "executeFlow"
+        }
+      ],
+      "type": "System",
+      "version": "0.0.4"
+    },
+    "id": "cmp1hhjin01az077549jf7dr7",
+    "number": "0.0.4"
+  }
+}

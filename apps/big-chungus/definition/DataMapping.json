@@ -1,0 +1,27 @@
+{
+  "api": "application",
+  "fields": [
+    {
+      "name": "id"
+    },
+    {
+      "name": "name"
+    },
+    {
+      "name": "description"
+    },
+    {
+      "name": "active"
+    },
+    {
+      "name": "substitutesDataMappingId"
+    },
+    {
+      "name": "moduleId"
+    }
+  ],
+  "metadata": {
+    "labelField": "name"
+  },
+  "modelName": "DataMapping"
+}

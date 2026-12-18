@@ -1,0 +1,73 @@
+{
+  "header": {
+    "active": true,
+    "dataFlowTypeId": "Document",
+    "description": "Auto-generated document flow for document First Document.",
+    "id": "documentFlowFirstDocument",
+    "logLevelId": "Info",
+    "moduleId": null,
+    "name": "Document Flow: First Document",
+    "substitutesDataFlowId": null
+  },
+  "version": {
+    "dataFlowId": "documentFlowFirstDocument",
+    "description": "",
+    "diagram": null,
+    "flow": {
+      "id": "cmp1k1r9102a707752y8wg5pg",
+      "metadata": {
+        "documentId": "firstDocument",
+        "flowTemplateType": "generic"
+      },
+      "name": "Document Flow: First Document",
+      "nodes": [
+        {
+          "data": {
+            "nextNodes": [
+              "buildPayload"
+            ]
+          },
+          "id": "request",
+          "name": "Request",
+          "type": "request"
+        },
+        {
+          "data": {
+            "nextNodes": [
+              "renderDocument"
+            ],
+            "transform": "$"
+          },
+          "id": "buildPayload",
+          "name": "Build Payload",
+          "type": "transform"
+        },
+        {
+          "data": {
+            "documentDesignTransform": "\"firstDocument\"",
+            "documentRenderFormatTransform": "\"Pdf\"",
+            "nextNodes": [
+              "response"
+            ],
+            "payloadTransform": "$"
+          },
+          "id": "renderDocument",
+          "name": "Render Document",
+          "type": "generateDocument"
+        },
+        {
+          "data": {
+            "responseTransform": "documentContent"
+          },
+          "id": "response",
+          "name": "Response",
+          "type": "response"
+        }
+      ],
+      "type": "Document",
+      "version": "0.0.1"
+    },
+    "id": "cmp1k1r9102a707752y8wg5pg",
+    "number": "0.0.1"
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "header": {
+    "active": true,
+    "description": "",
+    "id": "firstMapping",
+    "moduleId": null,
+    "name": "First Mapping",
+    "substitutesDataMappingId": null
+  },
+  "version": {
+    "dataMappingId": "firstMapping",
+    "description": null,
+    "diagram": {
+      "gridSize": 8,
+      "id": "05d489d1-5ca0-4c49-b03b-8d6a56ed5657",
+      "inputSchema": {
+        "type": "null"
+      },
+      "layers": [
+        {
+          "id": "afdc08c6-58a5-4ee0-b11a-4061094efa2b",
+          "isSvg": true,
+          "models": {
+            "c4f944c1-69de-44a2-9b56-a2969d328932": {
+              "color": "#00ff00",
+              "id": "c4f944c1-69de-44a2-9b56-a2969d328932",
+              "labels": [],
+              "points": [
+                {
+                  "id": "a258e7a4-3194-4668-b6e5-26518a97e541",
+                  "type": "point",
+                  "x": 727,
+                  "y": 200
+                },
+                {
+                  "id": "40a0c59d-c247-4a5b-99b2-ca18460ac92c",
+                  "type": "point",
+                  "x": 776,
+                  "y": 200
+                }
+              ],
+              "selected": false,
+              "source": "constant-node-1",
+              "sourcePort": "node-constant-node-1-header-output-port",
+              "target": "output-schema-node-1",
+              "targetPort": "node-output-schema-node-1-header-input-port",
+              "type": "default",
+              "width": 3
+            }
+          },
+          "selected": false,
+          "transformed": true,
+          "type": "diagram-links"
+        },
+        {
+          "id": "f8d7fd52-6756-49be-b97f-2f84e5be14fe",
+          "isSvg": false,
+          "models": {
+            "constant-node-1": {
+              "data": {
+                "value": "THIS IS THE FIRST BASE MAPPING"
+              },
+              "extras": {
+                "color": "#773399",
+                "name": "Constant (1)"
+              },
+              "fields": {
+                "expanded": {
+                  "cmp1jmbzf008z2a6kbbdtpzyi": true
+                },
+                "fieldPaths": {
+                  "cmp1jmbzf008z2a6kbbdtpzyi": [
+                    "value"
+                  ]
+                },
+                "fieldPorts": {},
+                "listFields": {},
+                "rootFields": [
+                  "cmp1jmbzf008z2a6kbbdtpzyi"
+                ]
+              },
+              "id": "constant-node-1",
+              "locked": false,
+              "ports": {
+                "node-constant-node-1-header-output-port": {
+                  "dataPath": [],
+                  "direction": "out",
+                  "header": true,
+                  "id": "node-constant-node-1-header-output-port",
+                  "links": [
+                    "c4f944c1-69de-44a2-9b56-a2969d328932"
+                  ],
+                  "name": "node-constant-node-1-header-output-port",
+                  "parentNode": "constant-node-1",
+                  "type": "default",
+                  "x": 720,
+                  "y": 193
+                }
+              },
+              "selected": true,
+              "type": "constant",
+              "x": 496,
+              "y": 184
+            },
+            "output-schema-node-1": {
+              "extras": {
+                "color": "#de5b5b",
+                "name": "Output Schema (1)"
+              },
+              "fields": {
+                "expanded": {},
+                "fieldPaths": {},
+                "fieldPorts": {},
+                "listFields": {},
+                "rootFields": []
+              },
+              "id": "output-schema-node-1",
+              "locked": false,
+              "ports": {
+                "node-output-schema-node-1-header-input-port": {
+                  "dataPath": [],
+                  "direction": "in",
+                  "header": true,
+                  "id": "node-output-schema-node-1-header-input-port",
+                  "links": [
+                    "c4f944c1-69de-44a2-9b56-a2969d328932"
+                  ],
+                  "maximumLinks": 1,
+                  "name": "node-output-schema-node-1-header-input-port",
+                  "parentNode": "output-schema-node-1",
+                  "type": "default",
+                  "x": 769,
+                  "y": 193
+                }
+              },
+              "selected": false,
+              "type": "outputSchema",
+              "x": 776,
+              "y": 184
+            }
+          },
+          "selected": false,
+          "transformed": true,
+          "type": "diagram-nodes"
+        },
+        {
+          "id": "a18a4e90-2ad7-46ce-afe7-606c9ebffa15",
+          "isSvg": true,
+          "models": {},
+          "transformed": true,
+          "type": "diagram-sketches"
+        }
+      ],
+      "offsetX": 4,
+      "offsetY": 31,
+      "outputSchema": {
+        "type": "string"
+      },
+      "schemas": {},
+      "zoom": 100
+    },
+    "id": "cmp1jnu4a025e0775fbxpax4r",
+    "mapping": {
+      "id": "cmp1jnu3p00b22a6kuk8lfd4u",
+      "inputSchema": {
+        "type": "null"
+      },
+      "nodes": {
+        "constant-node-1": {
+          "data": {
+            "mappings": [],
+            "value": "THIS IS THE FIRST BASE MAPPING"
+          },
+          "id": "constant-node-1",
+          "name": "Constant (1)",
+          "type": "constant"
+        },
+        "output-schema-node-1": {
+          "data": {
+            "mappings": [
+              {
+                "id": "c4f944c1-69de-44a2-9b56-a2969d328932",
+                "sourceDataPath": [],
+                "sourceNode": "constant-node-1",
+                "targetDataPath": [],
+                "targetNode": "output-schema-node-1"
+              }
+            ]
+          },
+          "id": "output-schema-node-1",
+          "name": "Output Schema (1)",
+          "type": "outputSchema"
+        }
+      },
+      "outputSchema": {
+        "type": "string"
+      }
+    },
+    "number": "0.0.1"
+  }
+}
