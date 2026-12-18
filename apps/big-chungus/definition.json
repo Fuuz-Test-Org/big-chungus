@@ -1,0 +1,347 @@
+{
+  "packageDefinition": {
+    "name": "Big Chungus"
+  },
+  "packageDefinitionSelections": [
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "active"
+        },
+        {
+          "name": "substitutesDataFlowId"
+        },
+        {
+          "name": "dataFlowTypeId"
+        },
+        {
+          "name": "logLevelId"
+        },
+        {
+          "name": "moduleId"
+        }
+      ],
+      "id": "big-chungus@2.1.0:application:DataFlow",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "DataFlow",
+      "packageDefinitionVersionId": "big-chungus@2.1.0",
+      "selected": [
+        {
+          "id": "btcIngest",
+          "label": "BTC Ingest"
+        },
+        {
+          "id": "documentFlowFirstDocument",
+          "label": "Document Flow: First Document"
+        },
+        {
+          "id": "flowA",
+          "label": "Flow A"
+        },
+        {
+          "id": "onlyAFlow",
+          "label": "Only A Flow"
+        },
+        {
+          "id": "secondFlow",
+          "label": "Second Flow"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "active"
+        },
+        {
+          "name": "substitutesDataMappingId"
+        },
+        {
+          "name": "moduleId"
+        }
+      ],
+      "id": "big-chungus@2.1.0:application:DataMapping",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "DataMapping",
+      "packageDefinitionVersionId": "big-chungus@2.1.0",
+      "selected": [
+        {
+          "id": "firstMapping",
+          "label": "First Mapping"
+        },
+        {
+          "id": "secondMapping",
+          "label": "Second Mapping"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "dataModelKindId"
+        }
+      ],
+      "id": "big-chungus@2.1.0:application:DataModel",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "DataModel",
+      "packageDefinitionVersionId": "big-chungus@2.1.0",
+      "selected": [
+        {
+          "id": "orderStatus",
+          "label": "OrderStatus"
+        },
+        {
+          "id": "secretsTest",
+          "label": "SecretsTest"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "active"
+        },
+        {
+          "name": "substitutesDocumentDesignId"
+        },
+        {
+          "name": "primaryGenerationDataFlowId"
+        }
+      ],
+      "id": "big-chungus@2.1.0:application:DocumentDesign",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "DocumentDesign",
+      "packageDefinitionVersionId": "big-chungus@2.1.0",
+      "selected": [
+        {
+          "id": "firstDocument",
+          "label": "First Document"
+        },
+        {
+          "id": "secondDocument",
+          "label": "Second Document"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "moduleGroupId"
+        }
+      ],
+      "id": "big-chungus@2.1.0:application:Module",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "Module",
+      "packageDefinitionVersionId": "big-chungus@2.1.0",
+      "selected": [
+        {
+          "id": "testing",
+          "label": "Testing"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "icon"
+        },
+        {
+          "name": "description"
+        }
+      ],
+      "id": "big-chungus@2.1.0:application:ModuleGroup",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "ModuleGroup",
+      "packageDefinitionVersionId": "big-chungus@2.1.0",
+      "selected": [
+        {
+          "id": "system",
+          "label": "System"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "status"
+        }
+      ],
+      "id": "big-chungus@2.1.0:application:OrderStatus",
+      "metadata": {
+        "labelField": "id"
+      },
+      "modelName": "OrderStatus",
+      "packageDefinitionVersionId": "big-chungus@2.1.0",
+      "selected": [
+        {
+          "id": "cmtmzotqn009l0775cfj9gvj1",
+          "label": "cmtmzotqn009l0775cfj9gvj1"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "substitutesSavedTransformId"
+        },
+        {
+          "name": "active"
+        },
+        {
+          "name": "deprecated"
+        }
+      ],
+      "id": "big-chungus@2.1.0:application:SavedTransform",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "SavedTransform",
+      "packageDefinitionVersionId": "big-chungus@2.1.0",
+      "selected": [
+        {
+          "id": "firstScript",
+          "label": "First Script"
+        },
+        {
+          "id": "scriptA",
+          "label": "Script A"
+        },
+        {
+          "id": "secondScript",
+          "label": "Second Script"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "active"
+        },
+        {
+          "name": "edgeScreen"
+        },
+        {
+          "name": "forceFullscreen"
+        },
+        {
+          "name": "moduleId"
+        },
+        {
+          "name": "substitutesScreenId"
+        },
+        {
+          "name": "isWidget"
+        }
+      ],
+      "id": "big-chungus@2.1.0:application:Screen",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "Screen",
+      "packageDefinitionVersionId": "big-chungus@2.1.0",
+      "selected": [
+        {
+          "id": "schedulerConfigurationComplexDistribution",
+          "label": "Scheduler Configuration Complex Distribution"
+        }
+      ]
+    }
+  ],
+  "packageDefinitionVersion": {
+    "id": "big-chungus@2.1.0",
+    "version": "2.1.0"
+  }
+}
