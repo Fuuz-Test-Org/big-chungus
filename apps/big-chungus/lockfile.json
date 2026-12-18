@@ -1,0 +1,68 @@
+{
+  "files": [
+    {
+      "path": "app-components/dataFlows/btcIngest.json",
+      "sha256": "3fe1c864b7940c05341bf79adc63021e853f21ebdcf8b335ac2d4009516bdd47"
+    },
+    {
+      "path": "app-components/dataFlows/flowA.json",
+      "sha256": "aef0eee92cf6445a5fa809974451dc922999424e85a7df917cd512c63ffc9dea"
+    },
+    {
+      "path": "app-components/dataFlows/onlyAFlow.json",
+      "sha256": "367f20c27a6ffec2ae1f84adf7a92a8fbfaa54e42a7454a8b47ace169a2cca8b"
+    },
+    {
+      "path": "app-components/dataModels/secretsTest.json",
+      "sha256": "dd47f24e2d0e6db3bac86dd8e529375cdd64367a4380e04b5fe23cacd4930741"
+    },
+    {
+      "path": "app-components/savedTransforms/scriptA.json",
+      "sha256": "c62deadcd67e72591ce9554da3c18148971f0b063ea8baf4299c75acc36fca01"
+    },
+    {
+      "path": "app-components/screens/schedulerConfigurationComplexDistribution.json",
+      "sha256": "1e150b9e6f69ccf93a3bad81d48e4fcfc9e9e48b2520413bb065014b27724281"
+    },
+    {
+      "path": "collections/Module/testing.json",
+      "sha256": "39515e7f0c3db89865aa09b3eb7b0f127a5c0c9e4c6a24290a1acbeee7ce035a"
+    },
+    {
+      "path": "collections/ModuleGroup/system.json",
+      "sha256": "487093772958d0fc3cb32eda24ed20c5869008b0533ba961906d417606c54be1"
+    },
+    {
+      "path": "definition.json",
+      "sha256": "07292fae5f56bec037c69b4f277f23f627dc4679cc1ababf0ed05cdaf847e304"
+    },
+    {
+      "path": "definition/DataFlow.json",
+      "sha256": "0aff73abbdeeee09c51dd0a5b63dae324da547dceeb4a29c9dd7acc005793f0b"
+    },
+    {
+      "path": "definition/DataModel.json",
+      "sha256": "657a8ab46c822434cbbaf57ea425cf44b866389b04ab959e580b19e7aa7c6b42"
+    },
+    {
+      "path": "definition/Module.json",
+      "sha256": "528569c9a8f365f12140bfaec06acfc093c36e6928bc95634c1f996906145ed4"
+    },
+    {
+      "path": "definition/ModuleGroup.json",
+      "sha256": "d439cf04a2392a5b79ec11bc46a82e9461323368fb26953e6a11530e34e97b5a"
+    },
+    {
+      "path": "definition/SavedTransform.json",
+      "sha256": "db2ec38216894418a61d79ea6288561e68a0c4fd203d4d0443f3df9b7385e01a"
+    },
+    {
+      "path": "definition/Screen.json",
+      "sha256": "6792aec8a926a27d1f002626f154b00ba79973bfbf5badd7ae347b04b7649527"
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "18ced1385d1e8d3f3f8e82d932902e10ce49c6e0f9223f8f4d75cd744f1f5194"
+    }
+  ]
+}
