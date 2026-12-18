@@ -1,0 +1,20 @@
+{
+  "header": {
+    "active": true,
+    "deprecated": false,
+    "description": "",
+    "id": "scriptA",
+    "name": "Script A",
+    "substitutesSavedTransformId": null
+  },
+  "version": {
+    "description": null,
+    "id": "cmxpfq75e03ls07756l6r6avp",
+    "inputSchema": {},
+    "number": "0.0.1",
+    "outputSchema": {},
+    "savedTransformId": "scriptA",
+    "scriptLanguageId": "JavaScript",
+    "transform": "return 123"
+  }
+}

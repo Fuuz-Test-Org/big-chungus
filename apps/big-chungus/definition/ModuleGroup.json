@@ -1,0 +1,21 @@
+{
+  "api": "application",
+  "fields": [
+    {
+      "name": "id"
+    },
+    {
+      "name": "name"
+    },
+    {
+      "name": "icon"
+    },
+    {
+      "name": "description"
+    }
+  ],
+  "metadata": {
+    "labelField": "name"
+  },
+  "modelName": "ModuleGroup"
+}

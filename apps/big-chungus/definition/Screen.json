@@ -1,0 +1,36 @@
+{
+  "api": "application",
+  "fields": [
+    {
+      "name": "id"
+    },
+    {
+      "name": "name"
+    },
+    {
+      "name": "description"
+    },
+    {
+      "name": "active"
+    },
+    {
+      "name": "edgeScreen"
+    },
+    {
+      "name": "forceFullscreen"
+    },
+    {
+      "name": "moduleId"
+    },
+    {
+      "name": "substitutesScreenId"
+    },
+    {
+      "name": "isWidget"
+    }
+  ],
+  "metadata": {
+    "labelField": "name"
+  },
+  "modelName": "Screen"
+}
