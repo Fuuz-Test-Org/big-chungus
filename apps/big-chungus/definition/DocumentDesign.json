@@ -1,0 +1,27 @@
+{
+  "api": "application",
+  "fields": [
+    {
+      "name": "id"
+    },
+    {
+      "name": "name"
+    },
+    {
+      "name": "description"
+    },
+    {
+      "name": "active"
+    },
+    {
+      "name": "substitutesDocumentDesignId"
+    },
+    {
+      "name": "primaryGenerationDataFlowId"
+    }
+  ],
+  "metadata": {
+    "labelField": "name"
+  },
+  "modelName": "DocumentDesign"
+}

@@ -1,0 +1,112 @@
+{
+  "header": {
+    "dataModelKindId": "reference",
+    "description": "",
+    "id": "orderStatus",
+    "name": "OrderStatus"
+  },
+  "migration": "$",
+  "migrations": [
+    {
+      "dataModelVersion": {
+        "number": "1"
+      },
+      "dataModelVersionId": "cmrnsxewn01bn0875ceema83d",
+      "mappingExpression": "$"
+    }
+  ],
+  "version": {
+    "dataModelId": "orderStatus",
+    "dataModelTypeId": "setup",
+    "id": "cmrnsxewn01bn0875ceema83d",
+    "modelDefinition": {
+      "description": "",
+      "fields": [
+        {
+          "description": "The primary unique ID of the record.  Every model should have an id field.",
+          "metadata": {
+            "mfgx": {
+              "mutations": {
+                "create": {
+                  "include": true
+                },
+                "update": {
+                  "include": false
+                }
+              },
+              "queries": {
+                "include": true
+              },
+              "where": {
+                "include": true
+              }
+            },
+            "unique": true
+          },
+          "name": "id",
+          "type": "ID!"
+        },
+        {
+          "description": "",
+          "metadata": {
+            "mfgx": {
+              "mutations": {
+                "create": {
+                  "include": true
+                },
+                "update": {
+                  "include": true
+                }
+              },
+              "queries": {
+                "include": true
+              },
+              "where": {
+                "include": true
+              }
+            },
+            "unique": false
+          },
+          "name": "status",
+          "type": "String"
+        }
+      ],
+      "kind": "Reference",
+      "metadata": {
+        "graphql": {
+          "type": "Object"
+        },
+        "mfgx": {
+          "customFields": {
+            "exposed": true
+          },
+          "dataChangeCapture": {
+            "exposed": true,
+            "retentionDays": 120
+          },
+          "editor": {
+            "autosort": true
+          },
+          "exposed": true,
+          "module": {
+            "group": {
+              "id": "system"
+            },
+            "id": "testing"
+          },
+          "mutable": true,
+          "mutations": {
+            "create": true,
+            "del": true,
+            "update": true
+          }
+        },
+        "mongo": {
+          "collection": "orderStatus"
+        }
+      },
+      "name": "OrderStatus"
+    },
+    "number": "1"
+  }
+}

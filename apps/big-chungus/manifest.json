@@ -9,6 +9,10 @@
   "collections": [
     {
       "api": "application",
+      "modelName": "OrderStatus"
+    },
+    {
+      "api": "application",
       "modelName": "ModuleGroup"
     },
     {

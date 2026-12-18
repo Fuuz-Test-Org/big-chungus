@@ -1,0 +1,60 @@
+{
+  "header": {
+    "active": true,
+    "description": "",
+    "id": "firstDocument",
+    "name": "First Document",
+    "primaryGenerationDataFlowId": "documentFlowFirstDocument",
+    "substitutesDocumentDesignId": null
+  },
+  "version": {
+    "description": "",
+    "design": {
+      "CalculationMode": "Interpretation",
+      "EngineVersion": "EngineV2",
+      "Pages": {
+        "0": {
+          "Border": ";;2;;;;;solid:Black",
+          "Brush": "solid:",
+          "Components": {
+            "0": {
+              "Border": ";;;;;;;solid:Black",
+              "Brush": "solid:",
+              "ClientRectangle": "2.1,0.8,1.7,0.2",
+              "Ident": "StiText",
+              "Interaction": {
+                "Ident": "StiInteraction"
+              },
+              "Name": "Text1",
+              "Text": {
+                "Value": "This is the first base document"
+              },
+              "TextBrush": "solid:Black",
+              "Type": "Expression"
+            }
+          },
+          "Guid": "d8748415434501841bfaf28531d5915f",
+          "Ident": "StiPage",
+          "Interaction": {
+            "Ident": "StiInteraction"
+          },
+          "Name": "Page1",
+          "Watermark": {
+            "TextBrush": "solid:50,0,0,0"
+          }
+        }
+      },
+      "ReportAlias": "Report",
+      "ReportChanged": "/Date(1778525300000-0400)/",
+      "ReportCreated": "/Date(1778525278000-0400)/",
+      "ReportFile": "null.mrt",
+      "ReportGuid": "4d6717a3ef374618a045f3a36e1b44e4",
+      "ReportName": "Report",
+      "ReportUnit": "Inches",
+      "ReportVersion": "2024.2.6"
+    },
+    "documentDesignId": "firstDocument",
+    "id": "cmp1k1r6p02a10775bf0d62vo",
+    "number": "1.0.0"
+  }
+}

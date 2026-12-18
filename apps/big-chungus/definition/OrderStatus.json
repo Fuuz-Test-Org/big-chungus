@@ -1,0 +1,15 @@
+{
+  "api": "application",
+  "fields": [
+    {
+      "name": "id"
+    },
+    {
+      "name": "status"
+    }
+  ],
+  "metadata": {
+    "labelField": "id"
+  },
+  "modelName": "OrderStatus"
+}

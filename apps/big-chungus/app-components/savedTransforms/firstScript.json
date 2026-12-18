@@ -1,0 +1,20 @@
+{
+  "header": {
+    "active": true,
+    "deprecated": false,
+    "description": "",
+    "id": "firstScript",
+    "name": "First Script",
+    "substitutesSavedTransformId": null
+  },
+  "version": {
+    "description": null,
+    "id": "cmp1io3kb01sd07752jythwr3",
+    "inputSchema": {},
+    "number": "0.0.1",
+    "outputSchema": {},
+    "savedTransformId": "firstScript",
+    "scriptLanguageId": "JSONata",
+    "transform": "\"This is the first base script\""
+  }
+}
