@@ -1,0 +1,226 @@
+{
+  "packageDefinition": {
+    "name": "Big Chungus"
+  },
+  "packageDefinitionSelections": [
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "active"
+        },
+        {
+          "name": "substitutesDataFlowId"
+        },
+        {
+          "name": "dataFlowTypeId"
+        },
+        {
+          "name": "logLevelId"
+        },
+        {
+          "name": "moduleId"
+        }
+      ],
+      "id": "big-chungus@1.0.0:application:DataFlow",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "DataFlow",
+      "packageDefinitionVersionId": "big-chungus@1.0.0",
+      "selected": [
+        {
+          "id": "btcIngest",
+          "label": "BTC Ingest"
+        },
+        {
+          "id": "flowA",
+          "label": "Flow A"
+        },
+        {
+          "id": "onlyAFlow",
+          "label": "Only A Flow"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "dataModelKindId"
+        }
+      ],
+      "id": "big-chungus@1.0.0:application:DataModel",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "DataModel",
+      "packageDefinitionVersionId": "big-chungus@1.0.0",
+      "selected": [
+        {
+          "id": "secretsTest",
+          "label": "SecretsTest"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "moduleGroupId"
+        }
+      ],
+      "id": "big-chungus@1.0.0:application:Module",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "Module",
+      "packageDefinitionVersionId": "big-chungus@1.0.0",
+      "selected": [
+        {
+          "id": "testing",
+          "label": "Testing"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "icon"
+        },
+        {
+          "name": "description"
+        }
+      ],
+      "id": "big-chungus@1.0.0:application:ModuleGroup",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "ModuleGroup",
+      "packageDefinitionVersionId": "big-chungus@1.0.0",
+      "selected": [
+        {
+          "id": "system",
+          "label": "System"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "substitutesSavedTransformId"
+        },
+        {
+          "name": "active"
+        },
+        {
+          "name": "deprecated"
+        }
+      ],
+      "id": "big-chungus@1.0.0:application:SavedTransform",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "SavedTransform",
+      "packageDefinitionVersionId": "big-chungus@1.0.0",
+      "selected": [
+        {
+          "id": "scriptA",
+          "label": "Script A"
+        }
+      ]
+    },
+    {
+      "api": "application",
+      "fields": [
+        {
+          "name": "id"
+        },
+        {
+          "name": "name"
+        },
+        {
+          "name": "description"
+        },
+        {
+          "name": "active"
+        },
+        {
+          "name": "edgeScreen"
+        },
+        {
+          "name": "forceFullscreen"
+        },
+        {
+          "name": "moduleId"
+        },
+        {
+          "name": "substitutesScreenId"
+        },
+        {
+          "name": "isWidget"
+        }
+      ],
+      "id": "big-chungus@1.0.0:application:Screen",
+      "metadata": {
+        "labelField": "name"
+      },
+      "modelName": "Screen",
+      "packageDefinitionVersionId": "big-chungus@1.0.0",
+      "selected": [
+        {
+          "id": "schedulerConfigurationComplexDistribution",
+          "label": "Scheduler Configuration Complex Distribution"
+        }
+      ]
+    }
+  ],
+  "packageDefinitionVersion": {
+    "id": "big-chungus@1.0.0",
+    "version": "1.0.0"
+  }
+}
