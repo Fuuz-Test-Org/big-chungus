@@ -1,0 +1,27 @@
+{
+  "api": "application",
+  "fields": [
+    {
+      "name": "id"
+    },
+    {
+      "name": "name"
+    },
+    {
+      "name": "description"
+    },
+    {
+      "name": "substitutesSavedTransformId"
+    },
+    {
+      "name": "active"
+    },
+    {
+      "name": "deprecated"
+    }
+  ],
+  "metadata": {
+    "labelField": "name"
+  },
+  "modelName": "SavedTransform"
+}

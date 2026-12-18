@@ -1,0 +1,33 @@
+{
+  "api": "application",
+  "fields": [
+    {
+      "name": "id"
+    },
+    {
+      "name": "name"
+    },
+    {
+      "name": "description"
+    },
+    {
+      "name": "active"
+    },
+    {
+      "name": "substitutesDataFlowId"
+    },
+    {
+      "name": "dataFlowTypeId"
+    },
+    {
+      "name": "logLevelId"
+    },
+    {
+      "name": "moduleId"
+    }
+  ],
+  "metadata": {
+    "labelField": "name"
+  },
+  "modelName": "DataFlow"
+}

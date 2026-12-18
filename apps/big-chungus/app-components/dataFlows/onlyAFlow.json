@@ -1,0 +1,289 @@
+{
+  "header": {
+    "active": true,
+    "dataFlowTypeId": "System",
+    "description": "",
+    "id": "onlyAFlow",
+    "logLevelId": "Info",
+    "moduleId": "testing",
+    "name": "Only A Flow",
+    "substitutesDataFlowId": null
+  },
+  "version": {
+    "dataFlowId": "onlyAFlow",
+    "description": "",
+    "diagram": {
+      "gridSize": 5,
+      "id": "cmxptrs6h020o0775diow439l",
+      "layers": [
+        {
+          "id": "803fba49-47fc-4a74-a2cd-34ee801f5c66",
+          "isSvg": true,
+          "models": {
+            "8c962a5d-7990-4255-8116-ae5c0dcb2d55": {
+              "curvyness": 50,
+              "id": "8c962a5d-7990-4255-8116-ae5c0dcb2d55",
+              "labels": [],
+              "points": [
+                {
+                  "id": "73da61b8-f41e-45ce-b8b2-44525db8bc19",
+                  "type": "point",
+                  "x": 453,
+                  "y": 366.52
+                },
+                {
+                  "id": "f863c9b7-2f9a-450b-a966-055aadd958e1",
+                  "type": "point",
+                  "x": 576.62,
+                  "y": 395.53
+                }
+              ],
+              "source": "76cb8372-ebb0-4123-9dcf-39325efb97df",
+              "sourcePort": "cmxptrod4006q356sm59j5j9x",
+              "target": "9c01df5d-a72b-447a-9cb9-839578c81d1c",
+              "targetPort": "cmxptrod3006c356sq2i2vvuf",
+              "type": "default",
+              "width": 3
+            },
+            "ab2f0024-c9fc-4f56-867f-48c4e1f67c8c": {
+              "curvyness": 50,
+              "id": "ab2f0024-c9fc-4f56-867f-48c4e1f67c8c",
+              "labels": [],
+              "points": [
+                {
+                  "id": "9e94592d-e81b-4291-89e8-72ac265fea7d",
+                  "type": "point",
+                  "x": 730.99,
+                  "y": 395.53
+                },
+                {
+                  "id": "c4646fb8-83a9-47e6-b1be-9093f4eea2c6",
+                  "type": "point",
+                  "x": 839.63,
+                  "y": 334.52
+                }
+              ],
+              "source": "9c01df5d-a72b-447a-9cb9-839578c81d1c",
+              "sourcePort": "cmxptrod3006e356sqsqtv5xx",
+              "target": "3f233cd2-1620-4c6e-942a-595d363d12cb",
+              "targetPort": "cmxptrod3006k356s8fbfa4wg",
+              "type": "default",
+              "width": 3
+            }
+          },
+          "transformed": true,
+          "type": "diagram-links"
+        },
+        {
+          "id": "c7a5b1c4-04d4-4809-9e56-8c4d4df1d943",
+          "isSvg": false,
+          "models": {
+            "3f233cd2-1620-4c6e-942a-595d363d12cb": {
+              "data": {
+                "nextNodes": [],
+                "outputSchema": {},
+                "responseTransform": "$"
+              },
+              "debug": {},
+              "id": "3f233cd2-1620-4c6e-942a-595d363d12cb",
+              "logging": {
+                "enableTraceLogging": false,
+                "executionFailed": true,
+                "executionMetrics": false,
+                "executionStarted": false,
+                "executionSucceeded": false
+              },
+              "name": "Response",
+              "ports": [
+                {
+                  "fieldLabel": "Response",
+                  "id": "cmxptrod3006k356s8fbfa4wg",
+                  "in": true,
+                  "links": [
+                    "ab2f0024-c9fc-4f56-867f-48c4e1f67c8c"
+                  ],
+                  "name": "cmxptrod3006l356shuoanq7j",
+                  "parentNode": "3f233cd2-1620-4c6e-942a-595d363d12cb",
+                  "type": "default",
+                  "x": 831.82,
+                  "y": 326.71
+                },
+                {
+                  "fieldLabel": "Output",
+                  "fieldPath": "data.nextNodes",
+                  "groupIndex": null,
+                  "groupPath": null,
+                  "id": "cmxptrod4006m356so0r21zz2",
+                  "in": false,
+                  "links": [],
+                  "name": "cmxptrod4006n356sr5tbbd68",
+                  "parentNode": "3f233cd2-1620-4c6e-942a-595d363d12cb",
+                  "type": "default",
+                  "x": 986.19,
+                  "y": 326.71
+                }
+              ],
+              "selected": true,
+              "type": "response",
+              "x": 840,
+              "y": 295
+            },
+            "76cb8372-ebb0-4123-9dcf-39325efb97df": {
+              "data": {
+                "context": {},
+                "nextNodes": [
+                  "9c01df5d-a72b-447a-9cb9-839578c81d1c"
+                ],
+                "payload": {}
+              },
+              "debug": {},
+              "id": "76cb8372-ebb0-4123-9dcf-39325efb97df",
+              "logging": {
+                "enableTraceLogging": false,
+                "executionFailed": true,
+                "executionMetrics": false,
+                "executionStarted": false,
+                "executionSucceeded": false
+              },
+              "name": "Source",
+              "ports": [
+                {
+                  "fieldLabel": "Output",
+                  "fieldPath": "data.nextNodes",
+                  "groupIndex": null,
+                  "groupPath": null,
+                  "id": "cmxptrod4006q356sm59j5j9x",
+                  "in": false,
+                  "links": [
+                    "8c962a5d-7990-4255-8116-ae5c0dcb2d55"
+                  ],
+                  "name": "cmxptrod4006r356skcwvcox2",
+                  "parentNode": "76cb8372-ebb0-4123-9dcf-39325efb97df",
+                  "type": "default",
+                  "x": 445.18,
+                  "y": 358.71
+                }
+              ],
+              "type": "debugSource",
+              "x": 299,
+              "y": 327
+            },
+            "9c01df5d-a72b-447a-9cb9-839578c81d1c": {
+              "data": {
+                "api": "application",
+                "nextNodes": [
+                  "3f233cd2-1620-4c6e-942a-595d363d12cb"
+                ],
+                "query": "{\r\n  dataFlow {\r\n    edges {\r\n      node {\r\n        id\r\n      }\r\n    }\r\n  }\r\n}",
+                "variablesTransform": "{}"
+              },
+              "debug": {},
+              "id": "9c01df5d-a72b-447a-9cb9-839578c81d1c",
+              "logging": {
+                "enableTraceLogging": false,
+                "executionFailed": true,
+                "executionMetrics": false,
+                "executionStarted": false,
+                "executionSucceeded": false
+              },
+              "name": "Query",
+              "ports": [
+                {
+                  "id": "cmxptrod3006c356sq2i2vvuf",
+                  "in": true,
+                  "links": [
+                    "8c962a5d-7990-4255-8116-ae5c0dcb2d55"
+                  ],
+                  "name": "cmxptrod3006d356sxpcj4qng",
+                  "parentNode": "9c01df5d-a72b-447a-9cb9-839578c81d1c",
+                  "type": "default",
+                  "x": 568.81,
+                  "y": 387.71
+                },
+                {
+                  "fieldLabel": "Output",
+                  "fieldPath": "data.nextNodes",
+                  "groupIndex": null,
+                  "groupPath": null,
+                  "id": "cmxptrod3006e356sqsqtv5xx",
+                  "in": false,
+                  "links": [
+                    "ab2f0024-c9fc-4f56-867f-48c4e1f67c8c"
+                  ],
+                  "name": "cmxptrod3006f356syyivadgj",
+                  "parentNode": "9c01df5d-a72b-447a-9cb9-839578c81d1c",
+                  "type": "default",
+                  "x": 723.18,
+                  "y": 387.71
+                }
+              ],
+              "type": "query",
+              "x": 577,
+              "y": 356
+            }
+          },
+          "transformed": true,
+          "type": "diagram-nodes"
+        }
+      ],
+      "name": "Only A Flow",
+      "offsetX": -141,
+      "offsetY": 135,
+      "type": "System",
+      "version": "0.0.2",
+      "walkthrough": {
+        "steps": []
+      },
+      "zoom": 100
+    },
+    "flow": {
+      "id": "cmxptrs6h020o0775diow439l",
+      "name": "Only A Flow",
+      "nodes": [
+        {
+          "data": {
+            "api": "application",
+            "nextNodes": [
+              "3f233cd2-1620-4c6e-942a-595d363d12cb"
+            ],
+            "query": "{\r\n  dataFlow {\r\n    edges {\r\n      node {\r\n        id\r\n      }\r\n    }\r\n  }\r\n}",
+            "variablesTransform": "{}"
+          },
+          "debug": {},
+          "id": "9c01df5d-a72b-447a-9cb9-839578c81d1c",
+          "logging": {
+            "enableTraceLogging": false,
+            "executionFailed": true,
+            "executionMetrics": false,
+            "executionStarted": false,
+            "executionSucceeded": false
+          },
+          "name": "Query",
+          "type": "query"
+        },
+        {
+          "data": {
+            "nextNodes": [],
+            "outputSchema": {},
+            "responseTransform": "$"
+          },
+          "debug": {},
+          "id": "3f233cd2-1620-4c6e-942a-595d363d12cb",
+          "logging": {
+            "enableTraceLogging": false,
+            "executionFailed": true,
+            "executionMetrics": false,
+            "executionStarted": false,
+            "executionSucceeded": false
+          },
+          "name": "Response",
+          "type": "response"
+        }
+      ],
+      "type": "System",
+      "version": "0.0.2"
+    },
+    "id": "cmxptrs6h020o0775diow439l",
+    "number": "0.0.2"
+  }
+}
